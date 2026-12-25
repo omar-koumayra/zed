@@ -1,10 +1,8 @@
+![Astronaut Victor Glover, redrawn by Zed in five styles](zed-styles.jpg)
+
 # Zed
 
 A personal assistant that runs on my Android phone, with no server behind it. I use it in WhatsApp and by voice.
-
-![Photos turned into art by Zed](zed-art.jpg)
-
-*Made by Zed. Original portraits: NASA.*
 
 ## What it does
 
@@ -13,7 +11,22 @@ A personal assistant that runs on my Android phone, with no server behind it. I 
 - **Memory:** remembers people, facts and routines when I ask it to. This stays on the phone
 - **Photo art:** paintings, stained glass, paper cut, cross-stitch patterns, string art, one-line portraits and more
 
+## The art
+
+![Eight styles: painting, stained glass, paper cut, cross-stitch, one line, string art, emoji and objects](zed-art.jpg)
+
+*Made by Zed. Original portraits: NASA.*
+
 ## How it's built
+
+```mermaid
+flowchart LR
+  W[WhatsApp message] --> A[Assistant<br>Node.js]
+  V[Voice command] --> A
+  A --> T[Bills, reminders,<br>text and memory]
+  A -- one job at a time, as JSON --> E[Art engine<br>Python]
+  E -- finished picture --> A
+```
 
 | Part | Technology |
 |---|---|
