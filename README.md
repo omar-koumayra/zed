@@ -45,4 +45,4 @@ Replies became slow and arrived twice. Two copies of the assistant were running 
 
 The code is private because it runs on my own accounts. I'm happy to walk through it in an interview.
 
-Built with AI-assisted development (Claude Code). Zed is a personal project and isn't connected to WhatsApp.
+Built with AI-assisted development (Claude Code). Zed is a personal project and isn't affiliated with WhatsApp.
